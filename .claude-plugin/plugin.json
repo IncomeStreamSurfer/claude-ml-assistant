@@ -1,0 +1,22 @@
+{
+  "name": "claude-ml-assistant",
+  "version": "1.0.0",
+  "description": "Machine learning development assistant for Claude Code",
+  "author": {
+    "name": "IncomeStreamSurfer",
+    "url": "https://github.com/IncomeStreamSurfer"
+  },
+  "homepage": "https://github.com/IncomeStreamSurfer/claude-ml-assistant",
+  "repository": "https://github.com/IncomeStreamSurfer/claude-ml-assistant",
+  "license": "MIT",
+  "keywords": [
+    "machine-learning",
+    "pytorch",
+    "tensorflow",
+    "scikit-learn",
+    "deep-learning",
+    "neural-networks",
+    "data-science",
+    "mlops"
+  ]
+}
